@@ -10,7 +10,8 @@ function Stats() {
   return (
     <div className="min-w-xs border px-4 rounded-xl">
         <h2 className="py-3 font-bold text-xl">Study Statistics</h2>
-        <StatCard title = "Total Cards"
+        <div className="">
+          <StatCard title = "Total Cards"
                   value = {40}
                   svg = {totalCardsSvg}/>
         <StatCard
@@ -25,6 +26,7 @@ function Stats() {
                 title = "Not Started"
                   value = {8}
                   svg = {notStartedSvg}/>
+        </div>
     </div>
   )
 }
